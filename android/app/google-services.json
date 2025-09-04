@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "60831744837",
+    "project_id": "haven-prototype",
+    "storage_bucket": "haven-prototype.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60831744837:android:8c7fc980c3974f5363f42c",
+        "android_client_info": {
+          "package_name": "com.ayushsapplication.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6fyfF1ePZtEaI1Nm5hYozfxsnR9LO70U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
